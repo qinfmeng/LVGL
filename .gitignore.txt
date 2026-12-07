@@ -1,0 +1,26 @@
+# Keil MDK-ARM 编译/调试产物
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.htm
+*.lnp
+*.sct
+*.bak
+*.tmp
+*.log
+*.uvguix.*
+*.Administrator
+*.user
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+.vscode/
